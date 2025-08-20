@@ -1,0 +1,11 @@
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\obj\Debug\TravelAgency.csproj.AssemblyReference.cache
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\obj\Debug\TravelAgency.FlightSearchForm.resources
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\obj\Debug\TravelAgency.MainForm.resources
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\obj\Debug\TravelAgency.csproj.GenerateResource.cache
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\obj\Debug\TravelAgency.csproj.CoreCompileInputs.cache
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\obj\Debug\TravelAgency.ReservationManagementForm.resources
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\bin\Debug\TravelAgency.exe.config
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\bin\Debug\TravelAgency.exe
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\bin\Debug\TravelAgency.pdb
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\obj\Debug\TravelAgency.exe
+C:\Users\tkbkr\source\repos\TravelAgency\TravelAgency\obj\Debug\TravelAgency.pdb
